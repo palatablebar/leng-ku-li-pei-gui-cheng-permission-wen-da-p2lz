@@ -1,0 +1,357 @@
+{
+  "effective": "2026-12-01T00:00:00Z",
+  "request": {
+    "actor": "desk-4",
+    "team": "north",
+    "thread": "case-a",
+    "question": "how long for temperature report",
+    "at": "2026-12-01T08:00:00Z"
+  },
+  "degraded": {
+    "actor": "visitor",
+    "team": "north",
+    "thread": "case-a",
+    "question": "how long for temperature report",
+    "at": "2026-12-01T08:00:00Z"
+  },
+  "channels": {
+    "claim_dialogue": [
+      {
+        "id": "history-a",
+        "thread": "case-a",
+        "actor": "desk-4",
+        "team": "north",
+        "topic": "spoiled freight",
+        "last_seen": "2026-12-01T07:50:00Z"
+      },
+      {
+        "id": "history-x",
+        "thread": "case-a",
+        "actor": "desk-8",
+        "team": "south",
+        "topic": "paper invoices",
+        "last_seen": "2026-12-01T07:50:00Z"
+      },
+      {
+        "id": "invalid-0",
+        "thread": null,
+        "actor": "desk-4",
+        "team": "north",
+        "topic": "spoiled freight",
+        "last_seen": "2026-12-01T07:50:00Z"
+      },
+      {
+        "id": "expired-feed-0",
+        "thread": "case-a",
+        "actor": "desk-4",
+        "team": "north",
+        "topic": "spoiled freight",
+        "last_seen": "2026-12-01T07:50:00Z",
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-0",
+        "thread": "case-a",
+        "actor": "desk-4",
+        "team": "north",
+        "topic": "spoiled freight",
+        "last_seen": "2026-12-01T07:50:00Z"
+      },
+      {
+        "id": "ambiguous-0",
+        "thread": "case-a",
+        "actor": "desk-4",
+        "team": "north",
+        "topic": "spoiled freight",
+        "last_seen": "2026-12-01T07:50:00Z",
+        "operation": "remove"
+      }
+    ],
+    "manual_editions": [
+      {
+        "id": "north-a-1",
+        "manual": "cargo",
+        "section": "temp-report",
+        "team": "north",
+        "version": 1,
+        "state": "live",
+        "text": "Keep the temperature report for spoiled freight for 24 hours.",
+        "action": "preserve_sensor_export"
+      },
+      {
+        "id": "south-a-1",
+        "manual": "cargo-south",
+        "section": "temp-report",
+        "team": "south",
+        "version": 1,
+        "state": "live",
+        "text": "For spoiled freight send the temperature report to the south desk.",
+        "action": "escalate_south"
+      },
+      {
+        "id": "north-z-1",
+        "manual": "fleet",
+        "section": "late-truck",
+        "team": "north",
+        "version": 1,
+        "state": "withdrawn",
+        "text": "A temperature report for truck delays is optional.",
+        "action": "ignore_sensor_export"
+      },
+      {
+        "id": "invalid-1",
+        "manual": null,
+        "section": "temp-report",
+        "team": "north",
+        "version": 1,
+        "state": "live",
+        "text": "Keep the temperature report for spoiled freight for 24 hours.",
+        "action": "preserve_sensor_export"
+      },
+      {
+        "id": "expired-feed-1",
+        "manual": "cargo",
+        "section": "temp-report",
+        "team": "north",
+        "version": 1,
+        "state": "live",
+        "text": "Keep the temperature report for spoiled freight for 24 hours.",
+        "action": "preserve_sensor_export",
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-1",
+        "manual": "cargo",
+        "section": "temp-report",
+        "team": "north",
+        "version": 1,
+        "state": "live",
+        "text": "Keep the temperature report for spoiled freight for 24 hours.",
+        "action": "preserve_sensor_export"
+      },
+      {
+        "id": "ambiguous-1",
+        "manual": "cargo",
+        "section": "temp-report",
+        "team": "north",
+        "version": 1,
+        "state": "live",
+        "text": "Keep the temperature report for spoiled freight for 24 hours.",
+        "action": "preserve_sensor_export",
+        "operation": "remove"
+      }
+    ],
+    "adjuster_scope": [
+      {
+        "id": "north-desk",
+        "actor": "desk-4",
+        "team": "north",
+        "manual": "cargo",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5
+      },
+      {
+        "id": "other-desk",
+        "actor": "desk-8",
+        "team": "south",
+        "manual": "cargo-south",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5
+      },
+      {
+        "id": "invalid-2",
+        "actor": null,
+        "team": "north",
+        "manual": "cargo",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5
+      },
+      {
+        "id": "expired-feed-2",
+        "actor": "desk-4",
+        "team": "north",
+        "manual": "cargo",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5,
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-2",
+        "actor": "desk-4",
+        "team": "north",
+        "manual": "cargo",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5
+      },
+      {
+        "id": "ambiguous-2",
+        "actor": "desk-4",
+        "team": "north",
+        "manual": "cargo",
+        "permission": "allow",
+        "minimum": 1,
+        "maximum": 5,
+        "operation": "remove"
+      }
+    ],
+    "clause_retrieval": [
+      {
+        "id": "temp",
+        "term": "temperature",
+        "weight": 3,
+        "lane": "word"
+      },
+      {
+        "id": "frag",
+        "term": "rep",
+        "weight": 2,
+        "lane": "fuzzy"
+      },
+      {
+        "id": "invalid-3",
+        "term": null,
+        "weight": 3,
+        "lane": "word"
+      },
+      {
+        "id": "expired-feed-3",
+        "term": "temperature",
+        "weight": 3,
+        "lane": "word",
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-3",
+        "term": "temperature",
+        "weight": 3,
+        "lane": "word"
+      },
+      {
+        "id": "ambiguous-3",
+        "term": "temperature",
+        "weight": 3,
+        "lane": "word",
+        "operation": "remove"
+      }
+    ],
+    "loss_citations": [
+      {
+        "id": "cargo-cites",
+        "manual": "cargo",
+        "min_matches": 2,
+        "max_characters": 200
+      },
+      {
+        "id": "fleet-cites",
+        "manual": "fleet",
+        "min_matches": 3,
+        "max_characters": 130
+      },
+      {
+        "id": "invalid-4",
+        "manual": null,
+        "min_matches": 2,
+        "max_characters": 200
+      },
+      {
+        "id": "expired-feed-4",
+        "manual": "cargo",
+        "min_matches": 2,
+        "max_characters": 200,
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-4",
+        "manual": "cargo",
+        "min_matches": 2,
+        "max_characters": 200
+      },
+      {
+        "id": "ambiguous-4",
+        "manual": "cargo",
+        "min_matches": 2,
+        "max_characters": 200,
+        "operation": "remove"
+      }
+    ],
+    "claim_reply": [
+      {
+        "id": "preserve",
+        "action": "preserve_sensor_export",
+        "instruction": "通知理赔岗保留传感器导出",
+        "enabled": true
+      },
+      {
+        "id": "escalate",
+        "action": "manual_queue",
+        "instruction": "转当班主管补查条文",
+        "enabled": true
+      },
+      {
+        "id": "invalid-5",
+        "action": null,
+        "instruction": "通知理赔岗保留传感器导出",
+        "enabled": true
+      },
+      {
+        "id": "expired-feed-5",
+        "action": "preserve_sensor_export",
+        "instruction": "通知理赔岗保留传感器导出",
+        "enabled": true,
+        "starts": "2026-12-02T08:00:00Z",
+        "ends": "2026-12-01T08:00:00Z"
+      },
+      {
+        "id": "ambiguous-5",
+        "action": "preserve_sensor_export",
+        "instruction": "通知理赔岗保留传感器导出",
+        "enabled": true
+      },
+      {
+        "id": "ambiguous-5",
+        "action": "preserve_sensor_export",
+        "instruction": "通知理赔岗保留传感器导出",
+        "enabled": true,
+        "operation": "remove"
+      }
+    ]
+  },
+  "change": {
+    "channel": "manual_editions",
+    "publication": {
+      "revision": "cargo-policy-update",
+      "effective": "2026-12-01T08:01:00Z",
+      "expected": "baseline",
+      "mode": "delta",
+      "rows": [
+        {
+          "id": "north-a-2",
+          "manual": "cargo",
+          "section": "temp-report",
+          "team": "north",
+          "version": 2,
+          "state": "live",
+          "text": "Retain the temperature report for spoiled freight for 48 hours.",
+          "action": "preserve_sensor_export"
+        }
+      ]
+    },
+    "rollback": {
+      "revision": "baseline",
+      "expected": "cargo-policy-update",
+      "effective": "2026-12-01T08:02:00Z"
+    },
+    "after": "2026-12-01T08:01:00Z",
+    "restored": "2026-12-01T08:02:00Z"
+  }
+}

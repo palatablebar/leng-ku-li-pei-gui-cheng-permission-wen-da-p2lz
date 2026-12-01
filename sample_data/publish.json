@@ -1,0 +1,18 @@
+{
+  "revision": "cargo-policy-update",
+  "effective": "2026-12-01T08:01:00Z",
+  "expected": "baseline",
+  "mode": "delta",
+  "rows": [
+    {
+      "id": "north-a-2",
+      "manual": "cargo",
+      "section": "temp-report",
+      "team": "north",
+      "version": 2,
+      "state": "live",
+      "text": "Retain the temperature report for spoiled freight for 48 hours.",
+      "action": "preserve_sensor_export"
+    }
+  ]
+}
